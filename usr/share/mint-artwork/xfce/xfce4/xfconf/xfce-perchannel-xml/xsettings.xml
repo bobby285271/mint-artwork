@@ -37,4 +37,7 @@
     <property name="CursorThemeSize" type="int" value="24"/>
     <property name="IMModule" type="empty"/>
   </property>
+  <property name="Xfce" type="empty">
+    <property name="SyncThemes" type="bool" value="true"/>
+  </property>
 </channel>

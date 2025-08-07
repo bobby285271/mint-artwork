@@ -1,3 +1,22 @@
+mint-artwork (1.9.2) zara; urgency=medium
+
+  [ Michael Webster ]
+  * Update some xfce defaults
+
+ -- Clement Lefebvre <root@linuxmint.com>  Wed, 06 Aug 2025 18:01:25 +0200
+
+mint-artwork (1.9.1) zara; urgency=medium
+
+  * Backgrounds: Adjust color temperature
+
+ -- Clement Lefebvre <root@linuxmint.com>  Sat, 12 Jul 2025 16:26:41 +0200
+
+mint-artwork (1.9.0) zara; urgency=medium
+
+  * Xfce: Adapt terminal color
+
+ -- Clement Lefebvre <root@linuxmint.com>  Sat, 12 Jul 2025 16:07:18 +0200
+
 mint-artwork (1.8.9) xia; urgency=medium
 
   * Xfce: Reduce panel icon sizes to 20px
