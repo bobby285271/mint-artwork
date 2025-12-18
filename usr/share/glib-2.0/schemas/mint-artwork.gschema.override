@@ -137,6 +137,9 @@ volume-sound-file="/usr/share/mint-artwork/sounds/volume.oga"
 session-manager-uses-logind=true
 settings-daemon-uses-logind=true
 
+[org.cinnamon.desktop.input-sources]
+xkb-options=['terminate:ctrl_alt_bksp']
+
 [org.nemo.desktop]
 computer-icon-visible=false
 home-icon-visible=false
