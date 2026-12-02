@@ -154,6 +154,7 @@ start-with-status-bar=true
 [org.nemo.preferences]
 thumbnail-limit=34359738368
 bulk-rename-tool=b'bulky'
+open-as-root-method="pkexec"
 
 [org.mate.interface]
 buttons-have-icons=false
@@ -259,3 +260,6 @@ startup-mode='cwd'
 
 [io.github.celluloid-player.Celluloid]
 mpv-options='hwdec=yes'
+
+[org.x.velocitty]
+palette='Mint'

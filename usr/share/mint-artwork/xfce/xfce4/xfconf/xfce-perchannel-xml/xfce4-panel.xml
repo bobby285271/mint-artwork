@@ -10,7 +10,6 @@
       <property name="position-locked" type="bool" value="true"/>
       <property name="size" type="uint" value="32"/>
       <property name="background-style" type="uint" value="0"/>
-      <property name="background-alpha" type="uint" value="95"/>
       <property name="enter-opacity" type="uint" value="100"/>
       <property name="leave-opacity" type="uint" value="100"/>
       <property name="icon-size" type="uint" value="20"/>
@@ -60,10 +59,6 @@
     </property>
     <property name="plugin-8" type="string" value="systray">
       <property name="icon-size" type="int" value="20"/>
-      <property name="names-visible" type="array">
-        <value type="string" value="networkmanager applet"/>
-      </property>
-      <property name="show-frame" type="bool" value="false"/>
     </property>
     <property name="plugin-9" type="string" value="notification-plugin"/>
     <property name="plugin-10" type="string" value="xapp-status-plugin"/>
