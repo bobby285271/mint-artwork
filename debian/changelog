@@ -1,3 +1,17 @@
+mint-artwork (2.0.1) adrien; urgency=medium
+
+  [ Michael Webster ]
+  * mint-artwork.gschema-override: superlight instead of mate-system-monitor
+
+ -- Clement Lefebvre <root@linuxmint.com>  Wed, 09 Dec 2026 12:54:58 +0000
+
+mint-artwork (2.0.0) adrien; urgency=medium
+
+  [ Michael Webster ]
+  * Add symlink for xdg-xfce-wayland
+
+ -- Clement Lefebvre <root@linuxmint.com>  Wed, 02 Dec 2026 15:16:46 +0000
+
 mint-artwork (1.9.9) adrien; urgency=medium
 
   * Whisker: Update favorites
